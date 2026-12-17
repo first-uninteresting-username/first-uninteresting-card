@@ -977,6 +977,12 @@
 		)
 	)
 	(junction
+		(at 171.45 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d7e745a-74b6-46db-b3a7-ed0c00c48c93")
+	)
+	(junction
 		(at 187.96 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1013,6 +1019,16 @@
 			(type default)
 		)
 		(uuid "29dd8ff3-8888-44f9-8525-1cddf63528b1")
+	)
+	(wire
+		(pts
+			(xy 171.45 83.82) (xy 180.34 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c2a88de-cb68-4a2a-b8cd-7762bb3632f2")
 	)
 	(wire
 		(pts
@@ -1056,13 +1072,33 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 83.82) (xy 180.34 83.82)
+			(xy 171.45 90.17) (xy 142.24 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c9c777d-f2aa-436e-bf4b-398c5bf4a9ad")
+	)
+	(wire
+		(pts
+			(xy 168.91 83.82) (xy 171.45 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "624a00de-17d8-46d1-8f5c-d7720ca94816")
+	)
+	(wire
+		(pts
+			(xy 171.45 83.82) (xy 171.45 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "718b56cc-15cc-4d7c-b04c-16043c897d30")
 	)
 	(wire
 		(pts
@@ -1113,6 +1149,26 @@
 			(type default)
 		)
 		(uuid "c123fab9-6a1f-4824-ad42-381df1097512")
+	)
+	(wire
+		(pts
+			(xy 142.24 71.12) (xy 148.59 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbf70830-ece7-4e45-affb-0d1a596ce481")
+	)
+	(wire
+		(pts
+			(xy 142.24 86.36) (xy 142.24 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee23ee15-5fb2-4c67-81b2-fe74b5bb9c5d")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -1432,6 +1488,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 142.24 74.93 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9674197d-5747-4d7b-bff9-d6243dd3cfd1")
+		(property "Reference" "D2"
+			(at 144.78 72.0724 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED"
+			(at 144.78 74.6124 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 142.24 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 142.24 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 142.24 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4e9b8283-c354-492d-805e-f3f75a4b5c0f")
+		)
+		(pin "1"
+			(uuid "11854d99-ddb0-4fe7-9b74-5adbd510426c")
+		)
+		(instances
+			(project "NFC-business-card-PCB"
+				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 187.96 87.63 0)
 		(unit 1)
@@ -1588,6 +1737,88 @@
 			(project "NFC-business-card-PCB"
 				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
 					(reference "AE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 142.24 82.55 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffbd99b7-a82a-467b-8e90-6c49b43f4acd")
+		(property "Reference" "R2"
+			(at 144.78 81.2799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "47"
+			(at 144.78 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 144.018 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 142.24 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c6cd7dc-f82d-479a-a0f9-d9692ff3e931")
+		)
+		(pin "2"
+			(uuid "f878134d-dedb-4a70-9529-b1087b17040b")
+		)
+		(instances
+			(project "NFC-business-card-PCB"
+				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
+					(reference "R2")
 					(unit 1)
 				)
 			)

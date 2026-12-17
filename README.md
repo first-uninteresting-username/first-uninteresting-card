@@ -4,6 +4,8 @@ First-uninteresting-card is a NFC round "card" made for day 3 of Hack Club Adven
 I decided to make it round, because I hate ergonomy and conventional shapes /j. I did that to pretend to be cool /gen.
 
 I made the back of the PCB look like a cookie, because that what was suggested to me by Kate on Slack.
+Jollycar suggested to add her pfp, so I did, lol.
+
 
 After proper [flashing](#flashing) it can be used as any ordinary NFC tag, including: opening a link, connecting to a Wi-Fi network or showing text
 
@@ -33,8 +35,8 @@ The NT3H2111 has 888 bytes of user memory, so a single compact record fits easil
 | ---------- | ----------------------------- | -------------- | -------------------------- | ------------------------------------------------ |
 | U2         | NXP NTAG I2C plus 1K NFC chip | NT3H2111W0FHKH | XQFN-8 1.6x1.6mm           | [C710403](https://jlcpcb.com/partdetail/C710403) |
 | C1         | Capacitor                     | 220nF          | 0603                       | [C21120](https://jlcpcb.com/partdetail/C21120)   |
-| R1         | Resistor                      | 47Ω            | 0603                       | [C23182](https://jlcpcb.com/partdetail/C23182)   |
-| D1         | LED                           | –              | 0805                       | [C2296](https://jlcpcb.com/partdetail/C2296)     |
+| R1, R2     | Resistor                      | 47Ω            | 0603                       | [C23182](https://jlcpcb.com/partdetail/C23182)   |
+| D1, D2     | LED                           | –              | 0805                       | [C2296](https://jlcpcb.com/partdetail/C2296)     |
 | AE1        | NFC antenna                   | 25x48mm        | etched into the PCB copper | –                                                |
 
 ## Flashing
